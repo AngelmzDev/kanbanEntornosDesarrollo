@@ -104,7 +104,7 @@ Nota: `Related Coberturas` es la columna virtual que AppSheet crea en Zonas por 
 ```
 [ZonaID].[TarifaBase] * SWITCH([Tamano], "Pequeño", 1, "Mediano", 1.5, "Grande", 2.5, 1)
 ```
-Tarifas y multiplicadores **ficticios**, pendientes de validar con el cliente.
+Tarifas y multiplicadores ficticios.
 
 **Regla 3 — Estados.** `Estado` no editable a mano. En *Behavior → Actions*, tabla Envios, tres acciones:
 

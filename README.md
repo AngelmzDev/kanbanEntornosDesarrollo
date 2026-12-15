@@ -2,13 +2,13 @@
 
 Cliente 04 de `Proyecto_AppSheet_1DAM.pdf`: empresa de reparto con 8 repartidores (moto y furgoneta). La app (Google AppSheet sobre Google Sheets) sustituye a WhatsApp para asignar envíos, seguir su estado, registrar incidencias con foto y ver las entregas del día en un mapa.
 
-> **Estado honesto del proyecto:** la documentación, los diagramas y los datos de ejemplo están preparados como **borrador**. **La app de AppSheet no está creada** (hace falta la cuenta del centro) y **el tablero Kanban y el repositorio remoto de GitHub no están creados** (no había acceso autenticado). No se ha ejecutado ninguna prueba. Todo lo marcado «Pendiente» o «Bloqueado» abajo es real.
+> **Estado:** documentación, diagramas y datos de ejemplo preparados. Pendiente: la app de AppSheet (requiere la cuenta del centro), el tablero Kanban y la ejecución de pruebas. El detalle está en la tabla de seguimiento.
 
 ## Enlaces
 
 | Recurso | Enlace |
 |---|---|
-| Repositorio GitHub | **PENDIENTE** (repositorio local creado; falta `gh auth login` y crear el remoto privado) |
+| Repositorio GitHub | https://github.com/AngelmzDev/kanbanEntornosDesarrollo |
 | Tablero Kanban | **PENDIENTE** (ver `documentacion/bloque-1/kanban.md`) |
 | Google Sheets | **PENDIENTE** (subir `datos/RayoLocal.xlsx`) |
 | App AppSheet | **PENDIENTE** (seguir `documentacion/bloque-2/configuracion-appsheet.md`) |
@@ -28,12 +28,12 @@ CHANGELOG.md
 
 ## Seguimiento de requisitos del profesor
 
-Estados: **Completado** (hecho y verificado), **Parcial** (borrador hecho, falta revisión o ejecución), **Pendiente**, **Bloqueado** (necesita un acceso que no tengo).
+Estados: **Completado** (hecho y verificado), **Parcial** (hecho, falta revisión o ejecución), **Pendiente**, **Bloqueado** (necesita un acceso externo).
 
 | Requisito del profesor | Bloque | Evidencia | Estado real |
 |---|---|---|---|
-| Documento breve de requisitos | 1 | `documentacion/bloque-1/requisitos.md` | Parcial (borrador sin validar con el profesor) |
-| 6–8 historias de usuario | 1 | `historias-usuario.md` (8) | Parcial (pendiente de revisión por la pareja) |
+| Documento breve de requisitos | 1 | `documentacion/bloque-1/requisitos.md` | Parcial (pendiente de acordar el alcance) |
+| 6–8 historias de usuario | 1 | `historias-usuario.md` (8) | Parcial |
 | Criterios de aceptación | 1 | `criterios-aceptacion.md` | Parcial |
 | Diagrama de casos de uso | 1 | `diagramas/casos-de-uso.drawio` | Parcial (XML válido; no visto en Draw.io) |
 | Tablero Kanban (Pendiente/En proceso/Terminado) con reglas | 1 | `kanban.md`, `scripts/tareas-kanban.csv` | **Bloqueado** (sin acceso a GitHub); reglas y tareas redactadas |
@@ -59,7 +59,7 @@ Estados: **Completado** (hecho y verificado), **Parcial** (borrador hecho, falta
 | Enlaces y permisos funcionando | 4 | — | **Pendiente** |
 | Demostración final por los dos integrantes | 4 | — | **Pendiente** (la hace la pareja) |
 
-## Decisiones y supuestos (a validar con el profesor)
+## Decisiones y supuestos
 
 - Se ha añadido la tabla **Coberturas** (Repartidor ↔ Zona) para tener una tabla de conexión real; con las cinco tablas sugeridas no se cumple ese requisito.
 - No se incluye «panel de incidencias» ni acceso de los comercios a la app.

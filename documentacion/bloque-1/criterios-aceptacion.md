@@ -22,7 +22,7 @@ Formato: Dado que… / Cuando… / Entonces… Los datos se refieren a `datos/Ra
 - **CA-03.3 (incorrecto)** Dado que abro un envío existente, cuando intento editar el precio a mano, entonces el campo no es editable.
 - **CA-03.4 (límite)** Dado un envío mediano a Norte (4,50 × 1,5), cuando lo guardo, entonces el precio es 6,75 € con dos decimales.
 
-> Tarifas y multiplicadores son **datos de ejemplo ficticios pendientes de validar**.
+> Tarifas y multiplicadores: datos de ejemplo ficticios.
 
 ## HU-04 · Mis envíos de hoy
 

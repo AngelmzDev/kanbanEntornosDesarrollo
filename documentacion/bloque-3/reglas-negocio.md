@@ -32,7 +32,7 @@ IF([Tamano] = "Grande",
 [ZonaID].[TarifaBase] * SWITCH([Tamano], "Pequeño", 1, "Mediano", 1.5, "Grande", 2.5, 1)
 ```
 
-> **Tarifas ficticias de ejemplo, pendientes de validar con el cliente** (Centro 3,50 €, Norte/Sur 4,50 €, Este/Oeste 5,00 €, Polígono 6,00 €).
+> **Tarifas ficticias de ejemplo** (Centro 3,50 €, Norte/Sur 4,50 €, Este/Oeste 5,00 €, Polígono 6,00 €).
 
 Ejemplos: Centro pequeño = 3,50 € · Norte mediano = 6,75 € · Polígono grande = 15,00 €.
 

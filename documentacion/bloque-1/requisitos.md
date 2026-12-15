@@ -1,6 +1,6 @@
 # Bloque 1 · Requisitos — Mensajería Rayo Local
 
-> **Estado del documento: BORRADOR.** Redactado a partir de la ficha del cliente 04 del enunciado (`Proyecto_AppSheet_1DAM.pdf`). Ningún requisito ha sido validado con el profesor ni con el cliente; el alcance final debe acordarse en clase (el enunciado lo exige).
+> Basado en la ficha del cliente 04 del enunciado (`Proyecto_AppSheet_1DAM.pdf`). El alcance final se acuerda en clase.
 
 ## 1. Problema del cliente
 

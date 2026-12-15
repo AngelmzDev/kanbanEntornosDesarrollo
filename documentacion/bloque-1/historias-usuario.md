@@ -1,6 +1,6 @@
 # Bloque 1 · Historias de usuario
 
-Ocho historias (el enunciado pide entre 6 y 8). Estado: **borrador pendiente de revisión por la pareja**. Los criterios de aceptación están en `criterios-aceptacion.md`.
+Ocho historias (el enunciado pide entre 6 y 8). Los criterios de aceptación están en `criterios-aceptacion.md`.
 
 | Código | Historia | Requisitos |
 |---|---|---|
