@@ -1,0 +1,11 @@
+# Temporales y entorno
+__pycache__/
+*.pyc
+.idea/
+.vscode/
+~$*
+*.tmp
+.env
+*.bak
+*.dtmp
+*.drawio.bkp
