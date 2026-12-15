@@ -13,4 +13,4 @@ Ocho historias (el enunciado pide entre 6 y 8). Los criterios de aceptación est
 | HU-07 | Como **gerente**, quiero consultar el estado de cualquier envío, para responder a un comercio que pregunta dónde está su paquete. | RF-06 |
 | HU-08 | Como **gerente**, quiero ver en un mapa las entregas del día, para repartir mejor la carga entre repartidores. | RF-08 |
 
-El mantenimiento de clientes, repartidores y zonas (RF-10) es necesario para que existan los datos de referencia; no se redacta como historia propia para no inflar el número de historias.
+El mantenimiento de clientes, repartidores y zonas (RF-10) proporciona los datos de referencia y no se redacta como historia propia.

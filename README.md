@@ -30,18 +30,18 @@ CHANGELOG.md
 
 Estados: **Completado** (hecho y verificado), **Parcial** (hecho, falta revisión o ejecución), **Pendiente**, **Bloqueado** (necesita un acceso externo).
 
-| Requisito del profesor | Bloque | Evidencia | Estado real |
+| Requisito del profesor | Bloque | Evidencia | Estado |
 |---|---|---|---|
 | Documento breve de requisitos | 1 | `documentacion/bloque-1/requisitos.md` | Parcial (pendiente de acordar el alcance) |
 | 6–8 historias de usuario | 1 | `historias-usuario.md` (8) | Parcial |
 | Criterios de aceptación | 1 | `criterios-aceptacion.md` | Parcial |
-| Diagrama de casos de uso | 1 | `diagramas/casos-de-uso.drawio` | Parcial (XML válido; no visto en Draw.io) |
-| Tablero Kanban (Pendiente/En proceso/Terminado) con reglas | 1 | `kanban.md`, `scripts/tareas-kanban.csv` | **Bloqueado** (sin acceso a GitHub); reglas y tareas redactadas |
+| Diagrama de casos de uso | 1 | `diagramas/casos-de-uso.drawio` | Parcial (revisión visual pendiente) |
+| Tablero Kanban (Pendiente/En proceso/Terminado) con reglas | 1 | `kanban.md`, `scripts/tareas-kanban.csv` | **Bloqueado** (creación del tablero pendiente); reglas y tareas redactadas |
 | Enlace o captura del tablero | 1 | — | **Bloqueado** |
 | 4–6 tablas relacionadas | 2 | `modelo-datos.md` (6) | Completado (diseño) |
 | Relación 1:N y tabla que conecta dos entidades | 2 | Cliente→Envío…; `Coberturas` | Completado (diseño) |
 | Clave por tabla y tipos adecuados | 2 | `modelo-datos.md` | Completado (diseño) |
-| Diagrama de clases | 2 | `diagramas/clases.drawio` | Parcial (XML válido; no visto en Draw.io) |
+| Diagrama de clases | 2 | `diagramas/clases.drawio` | Parcial (revisión visual pendiente) |
 | Hoja de cálculo con datos ficticios (5–10 filas/tabla orientativo) | 2 | `datos/RayoLocal.xlsx` (integridad comprobada con script) | Parcial (falta subirla a Google Sheets) |
 | Primera versión navegable en AppSheet (lista, detalle, formulario) | 2 | `configuracion-appsheet.md` (guía) | **Bloqueado** |
 | Enlace a la primera versión | 2 | — | **Bloqueado** |
@@ -49,13 +49,13 @@ Estados: **Completado** (hecho y verificado), **Parcial** (hecho, falta revisió
 | Regla 2: cálculo de precio | 3 | `reglas-negocio.md` (tarifas ficticias) | Parcial (diseñada, no implementada) |
 | Regla 3: cambio de estado | 3 | `reglas-negocio.md` | Parcial (diseñada, no implementada) |
 | ≥ 2 vistas/funciones adicionales (mapa, «Mis envíos de hoy») | 3 | `configuracion-appsheet.md` §5 | **Bloqueado** (no implementadas) |
-| Diagrama de actividad | 3 | `diagramas/actividad.drawio` | Parcial (hay que contrastarlo con la app real) |
+| Diagrama de actividad | 3 | `diagramas/actividad.drawio` | Parcial (pendiente de contrastar con la app real) |
 | Diagrama de estados | 3 | `diagramas/estados.drawio` | Parcial |
 | Diagrama de secuencia | 3 | `diagramas/secuencia.drawio` | Parcial |
 | Registro breve de cambios | 3 | `CHANGELOG.md` | Parcial (solo cambios de documentación) |
 | ≥ 5 casos de caja negra (plantilla para otra pareja) | 4 | `pruebas-caja-negra.md` (15) | Parcial (plantilla lista; **0 ejecutados**) |
-| Análisis de una regla | 4 | `analisis-regla.md` | Parcial (análisis hecho sobre la expresión propuesta; sin captura ni ejecución) |
-| Registro de incidencias y correcciones | 4 | `incidencias.md` | Parcial (plantilla vacía, sin errores reales) |
+| Análisis de una regla | 4 | `analisis-regla.md` | Parcial (sin ejecución ni captura) |
+| Registro de incidencias y correcciones | 4 | `incidencias.md` | Parcial (sin errores registrados) |
 | Enlaces y permisos funcionando | 4 | — | **Pendiente** |
 | Demostración final por los dos integrantes | 4 | — | **Pendiente** (la hace la pareja) |
 
@@ -64,8 +64,8 @@ Estados: **Completado** (hecho y verificado), **Parcial** (hecho, falta revisió
 - Se ha añadido la tabla **Coberturas** (Repartidor ↔ Zona) para tener una tabla de conexión real; con las cinco tablas sugeridas no se cumple ese requisito.
 - No se incluye «panel de incidencias» ni acceso de los comercios a la app.
 - Tarifas y multiplicadores de precio **ficticios**.
-- No se ha localizado `Entornos_1DAM_Analisis_y_Planificacion.pdf`; el bloque 1 se basa en el enunciado general.
-- No se han inventado responsables, fechas ni avances: las tareas del Kanban están sin asignar.
+- El bloque 1 se basa en el enunciado general; falta `Entornos_1DAM_Analisis_y_Planificacion.pdf`.
+- Responsables y fechas de las tareas del Kanban pendientes de asignación.
 
 ## Comprobaciones disponibles
 

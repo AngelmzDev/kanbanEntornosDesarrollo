@@ -14,7 +14,7 @@ from openpyxl.utils import get_column_letter
 
 SALIDA = Path(__file__).resolve().parent.parent / "datos" / "RayoLocal.xlsx"
 
-# --- Tarifas FICTICIAS de ejemplo (pendientes de validar con el cliente) ---
+# --- Tarifas ficticias de ejemplo ---
 MULT_TAMANO = {"Pequeño": 1.0, "Mediano": 1.5, "Grande": 2.5}
 
 zonas = [  # ZonaID, Nombre, TarifaBase, Activa

@@ -2,7 +2,7 @@
 
 **Regla elegida:** restricción de asignación de repartidor (regla 1): un paquete grande solo puede llevarlo un repartidor con furgoneta, y el repartidor debe estar activo y cubrir la zona.
 
-**Estado:** el análisis se ha hecho sobre la **expresión propuesta**; **no se ha ejecutado en AppSheet** y no hay captura de la configuración real. Al implementarla hay que (1) pegar aquí la expresión realmente usada si difiere y (2) rellenar la columna «Resultado obtenido».
+**Estado:** análisis sobre la expresión propuesta, pendiente de ejecutar en AppSheet. Al implementarla: (1) sustituir la expresión por la realmente usada si difiere y (2) rellenar la columna «Resultado obtenido».
 
 ## 1. Expresión (Valid If de `Envios.RepartidorID`)
 

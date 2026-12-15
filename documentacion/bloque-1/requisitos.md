@@ -65,4 +65,4 @@ Las tres reglas obligatorias (validación RF-03/RF-02, cálculo RF-04, cambio de
 2. ¿Tiene el cliente tarifas reales? Mientras tanto se usan tarifas **ficticias**.
 3. ¿La foto de la incidencia es obligatoria? Se propone opcional.
 4. Reparto de tareas y límite de trabajo en curso del tablero (ver `kanban.md`).
-5. No se ha localizado en el equipo el documento `Entornos_1DAM_Analisis_y_Planificacion.pdf`; los entregables del bloque 1 se han tomado del enunciado general.
+5. Falta el documento `Entornos_1DAM_Analisis_y_Planificacion.pdf`; los entregables del bloque 1 se basan en el enunciado general.

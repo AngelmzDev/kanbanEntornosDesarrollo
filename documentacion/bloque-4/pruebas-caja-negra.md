@@ -1,6 +1,6 @@
 # Bloque 4 · Pruebas de caja negra (plantilla)
 
-**Estado: NINGUNA PRUEBA EJECUTADA.** Esta es la plantilla para que **otra pareja** pruebe la app sin conocer cómo están configuradas las reglas. Las columnas *Resultado obtenido* y *Estado* las rellena esa pareja; mientras estén vacías, el estado es **Pendiente**. No sustituyen la revisión de la otra pareja.
+**Estado:** pruebas pendientes de ejecutar. Plantilla para que **otra pareja** pruebe la app sin conocer cómo están configuradas las reglas. Esa pareja rellena *Resultado obtenido* y *Estado*; mientras estén vacías, el estado es **Pendiente**.
 
 - Pareja probadora: ______ · Fecha: ______ · App/versión probada: ______
 - Estado posible: **Correcto** / **Error** / Pendiente (aún sin ejecutar)

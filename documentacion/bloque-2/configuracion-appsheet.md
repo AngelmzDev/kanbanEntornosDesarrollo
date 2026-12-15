@@ -1,6 +1,6 @@
-# Bloque 2 · Configuración de AppSheet (guía manual exacta)
+# Bloque 2 · Configuración de AppSheet (guía paso a paso)
 
-> **Estado: NO REALIZADA ni comprobada.** No he podido acceder a Google Sheets ni a AppSheet desde el entorno de trabajo (requieren la cuenta del centro). Esta guía indica qué introducir en cada pantalla. **Las expresiones no se han ejecutado en AppSheet**: al probarlas, anotad en `../bloque-4/incidencias.md` cualquier diferencia real. Las rutas de menú de AppSheet pueden variar ligeramente entre versiones.
+> **Estado:** configuración de AppSheet pendiente. La guía indica qué introducir en cada pantalla; las expresiones aún no se han ejecutado en AppSheet. Al probarlas, anotar en `../bloque-4/incidencias.md` cualquier diferencia. Las rutas de menú pueden variar entre versiones de AppSheet.
 
 Enlace a la app: **PENDIENTE** · Enlace a Google Sheets: **PENDIENTE**
 

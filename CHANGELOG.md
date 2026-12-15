@@ -1,6 +1,6 @@
 # Registro de cambios
 
-Solo se anotan cambios realmente hechos. Las fechas son las de los commits de este repositorio.
+Las fechas corresponden a los commits del repositorio.
 
 ## Sin versión publicada — versión inicial (2026-12-15)
 
@@ -11,7 +11,7 @@ Solo se anotan cambios realmente hechos. Las fechas son las de los commits de es
 
 ### Correcciones
 
-- Ninguna todavía (no se han ejecutado pruebas de la app).
+- Ninguna (pruebas de la app pendientes).
 
 ### Pendiente
 

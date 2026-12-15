@@ -1,6 +1,6 @@
 # Bloque 4 · Registro de incidencias y correcciones
 
-**Estado: sin errores registrados.** No se ha ejecutado ninguna prueba, así que no hay errores detectados. Aquí solo se anotan errores **realmente encontrados** (ni inventados ni supuestos).
+**Estado:** sin errores registrados (pruebas pendientes). Aquí se anotan los errores detectados durante las pruebas.
 
 ## Cómo se anota
 

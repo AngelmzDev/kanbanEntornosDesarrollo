@@ -2,7 +2,7 @@
 
 Los ficheros editables son los `.drawio` de esta carpeta (se abren en https://app.diagrams.net o en Draw.io Desktop). Debajo hay una versión Mermaid de cada uno para verlos directamente en GitHub. Las dos versiones representan lo mismo; si se cambia una, hay que actualizar la otra.
 
-> Los `.drawio` se han generado con `scripts/generar_diagramas.py` y su XML es válido, pero **no se ha podido comprobar visualmente el aspecto** en Draw.io desde el entorno de trabajo: ábrelos y ajusta posiciones si algo se solapa.
+> Los `.drawio` se generan con `scripts/generar_diagramas.py`. Revisión visual en Draw.io pendiente: si algo se solapa, ajustar posiciones.
 
 ## 1. Casos de uso (`casos-de-uso.drawio`)
 

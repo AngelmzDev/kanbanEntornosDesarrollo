@@ -1,6 +1,6 @@
 # Bloque 3 · Reglas de negocio
 
-Exactamente tres reglas, una por categoría exigida. **Estado: diseñadas, NO implementadas ni probadas en AppSheet** (ver `../bloque-2/configuracion-appsheet.md`, que contiene las expresiones y dónde pegarlas). No hay cuarta regla.
+Tres reglas, una por categoría exigida. **Estado:** diseñadas; implementación y pruebas en AppSheet pendientes (las expresiones y dónde pegarlas están en `../bloque-2/configuracion-appsheet.md`).
 
 ## Regla 1 · Validación / restricción — asignación de repartidor
 

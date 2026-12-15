@@ -1,11 +1,11 @@
 # Bloque 1 · Tablero Kanban
 
-**Estado real: el tablero de GitHub Projects NO está creado todavía.** En el entorno de trabajo no hay `gh` autenticado ni acceso a GitHub (el conector falló). Lo que sí existe es la definición completa de las tareas (`scripts/tareas-kanban.csv`) y un script que las convierte en issues. Cuando exista el tablero, pegar aquí su enlace:
+**Estado:** creación del tablero de GitHub Projects pendiente. Existen la definición de las tareas (`scripts/tareas-kanban.csv`) y un script que las convierte en issues. Cuando exista el tablero, añadir aquí su enlace:
 
 - Enlace al tablero: **PENDIENTE**
 - Captura del tablero: **PENDIENTE**
 
-## Cómo crearlo (intervención manual imprescindible)
+## Cómo crearlo
 
 1. `gh auth login` y crear el repositorio privado: `gh repo create RayoLocal --private --source . --push`
 2. `pwsh scripts/crear-kanban.ps1 -Repo USUARIO/RayoLocal` (crea las etiquetas y 18 issues).
@@ -30,7 +30,7 @@
 2. **En proceso → Terminado:** solo cuando se cumple el criterio de cierre **y lo ha comprobado la otra persona** de la pareja.
 3. Si la comprobación falla, la tarjeta vuelve a *En proceso* con un comentario que explica qué corregir.
 4. Se coge primero la tarea pendiente de mayor prioridad cuyas dependencias estén terminadas.
-5. Nadie marca como terminada una tarea que no ha hecho realmente.
+5. Una tarea solo se marca como terminada cuando está hecha.
 
 ## Gestión de bloqueos
 
@@ -41,7 +41,7 @@
 
 ## Tareas
 
-Todas figuran como **Pendiente**, sin responsable (no se asignan personas sin que la pareja lo decida) y sin fechas (las fija el profesor en Classroom). El documento los proyecta del CSV:
+Todas figuran como **Pendiente**, con responsable y fechas sin asignar (las fechas las fija el profesor en Classroom). Tabla generada a partir del CSV:
 
 | Id | Tarea | Criterio de cierre | Depende de | Bloque |
 |---|---|---|---|---|
@@ -64,4 +64,4 @@ Todas figuran como **Pendiente**, sin responsable (no se asignan personas sin qu
 | T17 | Registrar y corregir errores | Cada error corregido y repetido | T15 | 4 |
 | T18 | Preparar la demostración final | Enlaces y permisos comprobados | T17 | 4 |
 
-Bloqueos actuales: ninguno registrado (T05 y T07–T09 dependen de accesos que aún no se han comprobado).
+Bloqueos actuales: ninguno registrado. T05 y T07–T09 dependen de accesos aún sin comprobar.
