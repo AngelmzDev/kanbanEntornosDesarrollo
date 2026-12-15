@@ -4,7 +4,7 @@
 
 - Pareja probadora: ______ · Fecha: ______ · App/versión probada: ______
 - Estado posible: **Correcto** / **Error** / Pendiente (aún sin ejecutar)
-- Datos de entrada: ficticios de `datos/RayoLocal.xlsx`. Antes de empezar, poner la fecha de los envíos «de hoy» a la fecha real (ver `../bloque-2/configuracion-appsheet.md`).
+- Datos de entrada: ficticios de `datos/RayoLocal.xlsx`. Antes de empezar, poner la fecha de los envíos «de hoy» a la fecha actual (ver `../bloque-2/configuracion-appsheet.md`).
 
 | ID | Tipo | Acción | Datos de entrada | Resultado esperado | Resultado obtenido | Estado |
 |---|---|---|---|---|---|---|

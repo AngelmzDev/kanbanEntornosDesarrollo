@@ -1,6 +1,6 @@
 # Bloque 1 · Requisitos — Mensajería Rayo Local
 
-> Basado en la ficha del cliente 04 del enunciado (`Proyecto_AppSheet_1DAM.pdf`). El alcance final se acuerda en clase.
+> Basado en la ficha del cliente 04 (`Proyecto_AppSheet_1DAM.pdf`). El alcance final se acuerda en clase.
 
 ## 1. Problema del cliente
 
@@ -19,7 +19,7 @@ Contacto: Sergio Vidal, gerente.
 | Gerente (oficina) | Registra y asigna envíos, consulta estados, ve el mapa y las incidencias, mantiene clientes, repartidores y zonas. |
 | Repartidor | Ve sus envíos del día, cambia el estado de cada envío y registra incidencias con foto. |
 
-El **comercio cliente** no usa la app: el gerente responde a sus consultas. Dar acceso directo al cliente exigiría filtros por usuario, que el enunciado trata como mejora opcional. *(Decisión propuesta, pendiente de confirmar.)*
+El **comercio cliente** no usa la app: el gerente responde a sus consultas. Dar acceso directo al cliente exigiría filtros por usuario, que se considera una mejora opcional. *(Decisión propuesta, pendiente de confirmar.)*
 
 ## 3. Alcance
 
@@ -27,7 +27,7 @@ El **comercio cliente** no usa la app: el gerente responde a sus consultas. Dar 
 
 **Queda fuera:** notificaciones o avisos a clientes, automatizaciones, seguimiento GPS en tiempo real, facturación, acceso de los comercios a la app, dashboards y gráficos.
 
-El «panel de incidencias» de la ficha **no se incluye** salvo que el profesor lo acuerde; las incidencias se consultan desde el detalle del envío y desde la lista de incidencias necesaria para registrarlas.
+El «panel de incidencias» de la ficha **no se incluye** salvo que se acuerde en clase; las incidencias se consultan desde el detalle del envío y desde la lista de incidencias necesaria para registrarlas.
 
 ## 4. Requisitos funcionales
 
@@ -49,20 +49,20 @@ El «panel de incidencias» de la ficha **no se incluye** salvo que el profesor 
 | Código | Descripción | Justificación | Estado |
 |---|---|---|---|
 | RNF-01 | La app se usa desde el móvil (AppSheet). | Los repartidores trabajan en la calle. | Propuesto |
-| RNF-02 | Nombres, botones y mensajes en castellano; fechas `dd/mm/aaaa` y precios en euros. | Exigido por el enunciado. | Exigido |
-| RNF-03 | Los datos viven en Google Sheets y la app se construye en AppSheet. | Restricción tecnológica del enunciado. | Exigido |
-| RNF-04 | Solo datos ficticios (sin personas ni direcciones reales). | Exigido por el enunciado. | Exigido |
-| RNF-05 | La app se puede abrir y probar con las cuentas del centro. | Exigido por el enunciado. | Exigido |
+| RNF-02 | Nombres, botones y mensajes en castellano; fechas `dd/mm/aaaa` y precios en euros. | Requisito del proyecto. | Exigido |
+| RNF-03 | Los datos viven en Google Sheets y la app se construye en AppSheet. | Restricción tecnológica del proyecto. | Exigido |
+| RNF-04 | Solo datos ficticios (sin personas ni direcciones reales). | Requisito del proyecto. | Exigido |
+| RNF-05 | La app se puede abrir y probar con las cuentas del centro. | Requisito del proyecto. | Exigido |
 | RNF-06 | Interfaz sencilla: pocas pantallas y acciones con un solo botón. | Los repartidores no son personal técnico. | Propuesto |
 
 ## 6. Reglas de negocio asociadas
 
 Las tres reglas obligatorias (validación RF-03/RF-02, cálculo RF-04, cambio de estado RF-05) se detallan en `../bloque-3/reglas-negocio.md`.
 
-## 7. Cuestiones abiertas (a acordar con el profesor / cliente)
+## 7. Cuestiones abiertas (a acordar en clase / con el cliente)
 
 1. ¿Entra el panel de incidencias en la versión final?
 2. ¿Tiene el cliente tarifas reales? Mientras tanto se usan tarifas **ficticias**.
 3. ¿La foto de la incidencia es obligatoria? Se propone opcional.
 4. Reparto de tareas y límite de trabajo en curso del tablero (ver `kanban.md`).
-5. Falta el documento `Entornos_1DAM_Analisis_y_Planificacion.pdf`; los entregables del bloque 1 se basan en el enunciado general.
+5. Falta el documento `Entornos_1DAM_Analisis_y_Planificacion.pdf`, necesario para completar los entregables del bloque 1.

@@ -103,7 +103,7 @@ def casos_de_uso():
     d.v(250, 650, 560, 130,
         "<b>Notas</b><br>«include»: registrar un envío siempre exige asignar repartidor y calcular el precio.<br>"
         "«extend»: la incidencia solo ocurre cuando un envío en reparto no puede entregarse.<br>"
-        "El cliente (comercio) no usa la app: el gerente atiende sus consultas (alcance a confirmar con el profesor).",
+        "El cliente (comercio) no usa la app: el gerente atiende sus consultas (alcance pendiente de confirmar).",
         "text;html=1;align=left;verticalAlign=top;whiteSpace=wrap;fontSize=11;")
     d.guardar("casos-de-uso.drawio", 1100, 850)
 

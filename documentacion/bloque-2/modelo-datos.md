@@ -1,10 +1,10 @@
 # Bloque 2 · Modelo de datos
 
-Seis tablas (el enunciado exige entre 4 y 6). Diagrama UML: `diagramas/clases.drawio` (y su versión Mermaid en `diagramas/README.md`). Datos: `datos/RayoLocal.xlsx`.
+Seis tablas (el proyecto admite entre 4 y 6). Diagrama UML: `diagramas/clases.drawio` (y su versión Mermaid en `diagramas/README.md`). Datos: `datos/RayoLocal.xlsx`.
 
 ## Decisión sobre la tabla de conexión
 
-El enunciado exige **una relación 1:N** y **una tabla que conecte otras dos entidades** (ejemplo: Matrículas entre Alumnos y Grupos). Las cinco tablas sugeridas en la ficha (Clientes, Envíos, Repartidores, Zonas, Incidencias) cumplen el 1:N, pero **no tienen una tabla intermedia propiamente dicha**: Envíos referencia a otras tablas, pero no resuelve una relación N:M.
+El modelo requiere **una relación 1:N** y **una tabla que conecte otras dos entidades** (ejemplo: Matrículas entre Alumnos y Grupos). Las cinco tablas sugeridas en la ficha (Clientes, Envíos, Repartidores, Zonas, Incidencias) cumplen el 1:N, pero **no tienen una tabla intermedia propiamente dicha**: Envíos referencia a otras tablas, pero no resuelve una relación N:M.
 
 La ficha dice «asignar cada envío a un repartidor **según la zona**»: un repartidor puede atender varias zonas y una zona tiene varios repartidores. Es una relación N:M real, que se resuelve con una sexta tabla, **Coberturas** (Repartidor ↔ Zona). Así se cumple el requisito y la regla de asignación por zona se puede validar con datos. Total: 6 tablas, dentro del límite.
 
@@ -38,7 +38,7 @@ Tipos AppSheet. **Oblig.** = obligatorio (Required). PK = clave primaria (Key). 
 |---|---|---|---|---|---|
 | ZonaID | Text | PK | Sí | `ZON-01`… | Identifica la zona |
 | Nombre | Text | Label | Sí | | Centro, Norte, Sur… |
-| TarifaBase | Price | | Sí | > 0 | Precio de un paquete pequeño (**ficticio**) |
+| TarifaBase | Price | | Sí | > 0 | Precio de un paquete pequeño |
 | Activa | Yes/No | | Sí | | Zona en servicio |
 
 ### Repartidores
@@ -46,11 +46,11 @@ Tipos AppSheet. **Oblig.** = obligatorio (Required). PK = clave primaria (Key). 
 | Campo | Tipo | Clave/Ref | Oblig. | Valores | Finalidad |
 |---|---|---|---|---|---|
 | RepartidorID | Text | PK | Sí | `REP-01`… | Identifica al repartidor |
-| Nombre | Text | Label | Sí | | Nombre (ficticio) |
+| Nombre | Text | Label | Sí | | Nombre del repartidor |
 | Telefono | Phone | | Sí | | Contacto |
 | Email | Email | | Sí | | Cuenta con la que entra a la app (para «Mis envíos de hoy») |
 | Vehiculo | Enum | | Sí | Moto, Furgoneta | Determina si puede llevar paquetes grandes |
-| Matricula | Text | | Sí | | Matrícula (ficticia) |
+| Matricula | Text | | Sí | | Matrícula del vehículo |
 | Activo | Yes/No | | Sí | | Disponible para recibir envíos |
 
 ### Coberturas (tabla de conexión Repartidor ↔ Zona)

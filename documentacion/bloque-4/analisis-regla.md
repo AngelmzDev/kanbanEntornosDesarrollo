@@ -2,7 +2,7 @@
 
 **Regla elegida:** restricción de asignación de repartidor (regla 1): un paquete grande solo puede llevarlo un repartidor con furgoneta, y el repartidor debe estar activo y cubrir la zona.
 
-**Estado:** análisis sobre la expresión propuesta, pendiente de ejecutar en AppSheet. Al implementarla: (1) sustituir la expresión por la realmente usada si difiere y (2) rellenar la columna «Resultado obtenido».
+**Estado:** análisis sobre la expresión propuesta, pendiente de ejecutar en AppSheet. Al implementarla: (1) sustituir la expresión por la utilizada si difiere y (2) rellenar la columna «Resultado obtenido».
 
 ## 1. Expresión (Valid If de `Envios.RepartidorID`)
 
@@ -14,7 +14,7 @@ IF([Tamano] = "Grande",
              SELECT(Repartidores[RepartidorID], [Activo])))
 ```
 
-Captura de la configuración real: **PENDIENTE** (`documentacion/bloque-4/capturas/`).
+Captura de la configuración: **PENDIENTE** (`documentacion/bloque-4/capturas/`).
 
 ## 2. Qué evalúa
 

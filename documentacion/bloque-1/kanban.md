@@ -35,17 +35,17 @@
 ## Gestión de bloqueos
 
 - Se marca la tarjeta con la etiqueta `bloqueada` y se escribe en un comentario la causa y qué se necesita.
-- Se anota quién va a resolverlo; si la causa es externa (profesor, permisos de AppSheet), se anota a quién se pregunta.
+- Se anota quién va a resolverlo; si la causa es externa (permisos de AppSheet, dudas de alcance), se anota a quién se pregunta.
 - Al resolverse se quita la etiqueta y se comenta cómo se resolvió.
 - Revisión del tablero al inicio de cada sesión de trabajo: primero tarjetas cercanas a terminar, luego las bloqueadas, luego las más antiguas.
 
 ## Tareas
 
-Todas figuran como **Pendiente**, con responsable y fechas sin asignar (las fechas las fija el profesor en Classroom). Tabla generada a partir del CSV:
+Todas figuran como **Pendiente**, con responsable y fechas sin asignar (las fechas se fijan en Classroom). Tabla generada a partir del CSV:
 
 | Id | Tarea | Criterio de cierre | Depende de | Bloque |
 |---|---|---|---|---|
-| T01 | Acordar con el profesor el alcance final | Alcance anotado y revisado | — | 1 |
+| T01 | Confirmar el alcance final | Alcance anotado y revisado | — | 1 |
 | T02 | Revisar y validar requisitos e historias | Ambos han revisado | T01 | 1 |
 | T03 | Revisar criterios de aceptación | Cada HU con criterio normal e incorrecto/límite | T02 | 1 |
 | T04 | Revisar el diagrama de casos de uso | Se abre y coincide con las historias | T02 | 1 |
@@ -58,8 +58,8 @@ Todas figuran como **Pendiente**, con responsable y fechas sin asignar (las fech
 | T11 | Implementar cálculo de precio | CA-03.x superados | T09 | 3 |
 | T12 | Implementar cambios de estado | CA-05.x y CA-06.x superados | T09 | 3 |
 | T13 | Crear vistas mapa y Mis envíos de hoy | CA-04.x y CA-08.x superados | T10 | 3 |
-| T14 | Revisar diagramas de actividad, estados y secuencia | Coinciden con la app real | T12 | 3 |
-| T15 | Intercambiar la app y ejecutar pruebas | ≥ 5 casos con resultado real | T13 | 4 |
+| T14 | Revisar diagramas de actividad, estados y secuencia | Coinciden con la app | T12 | 3 |
+| T15 | Intercambiar la app y ejecutar pruebas | ≥ 5 casos con resultado anotado | T13 | 4 |
 | T16 | Analizar una regla | Ramas ejecutadas y resultados anotados | T10 | 4 |
 | T17 | Registrar y corregir errores | Cada error corregido y repetido | T15 | 4 |
 | T18 | Preparar la demostración final | Enlaces y permisos comprobados | T17 | 4 |

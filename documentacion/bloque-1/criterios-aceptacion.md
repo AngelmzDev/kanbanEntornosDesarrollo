@@ -22,8 +22,6 @@ Formato: Dado que… / Cuando… / Entonces… Los datos se refieren a `datos/Ra
 - **CA-03.3 (incorrecto)** Dado que abro un envío existente, cuando intento editar el precio a mano, entonces el campo no es editable.
 - **CA-03.4 (límite)** Dado un envío mediano a Norte (4,50 × 1,5), cuando lo guardo, entonces el precio es 6,75 € con dos decimales.
 
-> Tarifas y multiplicadores: datos de ejemplo ficticios.
-
 ## HU-04 · Mis envíos de hoy
 
 - **CA-04.1 (normal)** Dado que soy REP-01 y hoy tengo envíos, cuando abro «Mis envíos de hoy», entonces veo solo mis envíos con fecha de hoy.

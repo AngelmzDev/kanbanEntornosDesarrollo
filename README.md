@@ -26,11 +26,11 @@ scripts/                auxiliares: generar datos/diagramas y crear issues
 CHANGELOG.md
 ```
 
-## Seguimiento de requisitos del profesor
+## Seguimiento de requisitos
 
 Estados: **Completado** (hecho y verificado), **Parcial** (hecho, falta revisión o ejecución), **Pendiente**, **Bloqueado** (necesita un acceso externo).
 
-| Requisito del profesor | Bloque | Evidencia | Estado |
+| Requisito | Bloque | Evidencia | Estado |
 |---|---|---|---|
 | Documento breve de requisitos | 1 | `documentacion/bloque-1/requisitos.md` | Parcial |
 | 6–8 historias de usuario | 1 | `historias-usuario.md` (8) | Parcial |
@@ -46,7 +46,7 @@ Estados: **Completado** (hecho y verificado), **Parcial** (hecho, falta revisió
 | Primera versión navegable en AppSheet (lista, detalle, formulario) | 2 | `configuracion-appsheet.md` (guía) | **Bloqueado** |
 | Enlace a la primera versión | 2 | — | **Bloqueado** |
 | Regla 1: validación (grande ⇒ furgoneta; zona) | 3 | `reglas-negocio.md` | Parcial |
-| Regla 2: cálculo de precio | 3 | `reglas-negocio.md` (tarifas ficticias) | Parcial |
+| Regla 2: cálculo de precio | 3 | `reglas-negocio.md` | Parcial |
 | Regla 3: cambio de estado | 3 | `reglas-negocio.md` | Parcial |
 | ≥ 2 vistas/funciones adicionales (mapa, «Mis envíos de hoy») | 3 | `configuracion-appsheet.md` §5 | **Bloqueado** |
 | Diagrama de actividad | 3 | `diagramas/actividad.drawio` | Parcial |
@@ -61,10 +61,10 @@ Estados: **Completado** (hecho y verificado), **Parcial** (hecho, falta revisió
 
 ## Decisiones y supuestos
 
-- Se ha añadido la tabla **Coberturas** (Repartidor ↔ Zona) para tener una tabla de conexión real; con las cinco tablas sugeridas no se cumple ese requisito.
+- Se ha añadido la tabla **Coberturas** (Repartidor ↔ Zona) para tener una tabla de conexión; con las cinco tablas sugeridas no se cumple ese requisito.
 - No se incluye «panel de incidencias» ni acceso de los comercios a la app.
 - Tarifas y multiplicadores de precio **ficticios**.
-- El bloque 1 se basa en el enunciado general; falta `Entornos_1DAM_Analisis_y_Planificacion.pdf`.
+- Falta el documento `Entornos_1DAM_Analisis_y_Planificacion.pdf` para completar el bloque 1.
 - Responsables y fechas de las tareas del Kanban pendientes de asignación.
 
 ## Comprobaciones disponibles

@@ -1,5 +1,5 @@
 ﻿id,titulo,descripcion,criterio_cierre,dependencias,bloque
-T01,Acordar con el profesor el alcance final,Confirmar qué funcionalidades de la ficha entran (panel de incidencias; foto obligatoria; acceso del cliente).,Alcance anotado en documentacion/bloque-1/requisitos.md y revisado por la pareja.,Ninguna,1
+T01,Confirmar el alcance final,Confirmar qué funcionalidades de la ficha entran (panel de incidencias; foto obligatoria; acceso del cliente).,Alcance anotado en documentacion/bloque-1/requisitos.md y revisado por la pareja.,Ninguna,1
 T02,Revisar y validar requisitos y historias de usuario,Leer y corregir el borrador de requisitos e historias.,Ambos integrantes han revisado y el estado de los RF/RNF refleja lo acordado.,T01,1
 T03,Revisar criterios de aceptación,Comprobar que cada historia tiene criterios Dado/Cuando/Entonces concretos.,Cada HU tiene al menos un criterio normal y uno incorrecto o límite.,T02,1
 T04,Revisar el diagrama de casos de uso,Abrir casos-de-uso.drawio en Draw.io y comprobar actores y relaciones.,El diagrama se abre y coincide con las historias.,T02,1
@@ -12,9 +12,9 @@ T10,Implementar regla de validación de repartidor,Valid If de Envios.Repartidor
 T11,Implementar cálculo de precio,App formula de Envios.Precio con tarifas de ejemplo.,Pruebas de CA-03.x superadas.,T09,3
 T12,Implementar cambios de estado,Acciones y Estado no editable.,Pruebas de CA-05.x y CA-06.x superadas.,T09,3
 T13,Crear vistas mapa y Mis envíos de hoy,Slices y vistas adicionales.,Pruebas de CA-04.x y CA-08.x superadas.,T10,3
-T14,Revisar diagramas de actividad estados y secuencia,Comprobar que coinciden con la app real.,Diagramas coherentes con la configuración real.,T12,3
-T15,Intercambiar la app con otra pareja y ejecutar pruebas,Rellenar la plantilla de pruebas de caja negra con la otra pareja.,Al menos 5 casos con resultado real anotado.,T13,4
-T16,Analizar una regla,Completar analisis-regla.md con la expresión real y captura.,Casos de rama ejecutados y resultados anotados.,T10,4
+T14,Revisar diagramas de actividad estados y secuencia,Comprobar que coinciden con la app.,Diagramas coherentes con la configuración de la app.,T12,3
+T15,Intercambiar la app con otra pareja y ejecutar pruebas,Rellenar la plantilla de pruebas de caja negra con la otra pareja.,Al menos 5 casos con resultado anotado.,T13,4
+T16,Analizar una regla,Completar analisis-regla.md con la expresión utilizada y su captura.,Casos de rama ejecutados y resultados anotados.,T10,4
 T17,Registrar y corregir errores,Anotar errores reales en incidencias.md y repetir pruebas.,Cada error tiene corrección y repetición verificada.,T15,4
 T18,Preparar la demostración final,Comprobar enlaces y permisos y repartir qué explica cada integrante.,Enlaces funcionan y ambos saben explicar la app.,T17,4
 

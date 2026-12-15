@@ -4,7 +4,7 @@ Tres reglas, una por categoría exigida. **Estado:** diseñadas; implementación
 
 ## Regla 1 · Validación / restricción — asignación de repartidor
 
-**Enunciado.** Un paquete grande no puede asignarse a un repartidor con moto, y todo envío debe asignarse a un repartidor activo que cubra la zona de destino.
+**Definición.** Un paquete grande no puede asignarse a un repartidor con moto, y todo envío debe asignarse a un repartidor activo que cubra la zona de destino.
 
 **Mecanismo.** *Valid If* de `Envios.RepartidorID`: el desplegable solo ofrece repartidores válidos y la app rechaza cualquier otro.
 
@@ -20,7 +20,7 @@ IF([Tamano] = "Grande",
 
 ## Regla 2 · Cálculo automático — precio
 
-**Enunciado.** Precio = tarifa base de la zona × multiplicador del tamaño.
+**Definición.** Precio = tarifa base de la zona × multiplicador del tamaño.
 
 | Tamaño | Multiplicador |
 |---|---|

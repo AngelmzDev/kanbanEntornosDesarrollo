@@ -8,8 +8,8 @@ Enlace a la app: **PENDIENTE** · Enlace a Google Sheets: **PENDIENTE**
 
 1. Con la cuenta del centro: Google Drive → Nuevo → Subir archivo → `datos/RayoLocal.xlsx` → abrir con Hojas de cálculo → *Archivo → Guardar como hoja de cálculo de Google*.
 2. Comprobar que hay 6 pestañas (`Clientes`, `Zonas`, `Repartidores`, `Coberturas`, `Envios`, `Incidencias`), fila 1 solo con encabezados y fechas en formato `dd/mm/aaaa`.
-3. Compartir con la pareja (editor) y con quien indique el profesor.
-4. Las fechas de `FechaEnvio` de los envíos «de hoy» son `15/12/2026`. **Para las vistas «del día» hay que cambiar esas fechas a la fecha real de la prueba** (o crear envíos nuevos).
+3. Compartir con la pareja (editor) y con las cuentas que se indiquen en clase.
+4. Las fechas de `FechaEnvio` de los envíos «de hoy» son `15/12/2026`. **Para las vistas «del día» hay que cambiar esas fechas a la fecha de la prueba** (o crear envíos nuevos).
 
 ## 2. Crear la app
 
@@ -104,7 +104,6 @@ Nota: `Related Coberturas` es la columna virtual que AppSheet crea en Zonas por 
 ```
 [ZonaID].[TarifaBase] * SWITCH([Tamano], "Pequeño", 1, "Mediano", 1.5, "Grande", 2.5, 1)
 ```
-Tarifas y multiplicadores ficticios.
 
 **Regla 3 — Estados.** `Estado` no editable a mano. En *Behavior → Actions*, tabla Envios, tres acciones:
 
@@ -137,13 +136,13 @@ Para probar «Mis envíos de hoy» el correo de un repartidor debe ser la cuenta
 
 Menú principal sugerido: Mis envíos de hoy · Mapa de entregas · Envíos · Incidencias · (resto de tablas en el menú).
 
-No se crea panel de incidencias ni dashboards (fuera de alcance salvo que lo acuerde el profesor).
+No se crea panel de incidencias ni dashboards (fuera de alcance salvo que se acuerde en clase).
 
 ## 6. Acceso
 
-*Share*: añadir la cuenta del profesor y de la pareja revisora. Anotar aquí el acceso de prueba: **PENDIENTE**.
+*Share*: añadir las cuentas de la pareja revisora y las que se indiquen en clase. Anotar aquí el acceso de prueba: **PENDIENTE**.
 
-## 7. Comprobaciones del bloque 2 (anotar resultado real)
+## 7. Comprobaciones del bloque 2 (anotar resultado)
 
 | Comprobación | Resultado |
 |---|---|

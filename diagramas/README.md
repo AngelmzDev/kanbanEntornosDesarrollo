@@ -147,5 +147,5 @@ sequenceDiagram
 
 ## Coherencia con la app
 
-Los diagramas de actividad, estados y secuencia describen la configuración **prevista** (`documentacion/bloque-2/configuracion-appsheet.md`). Hay que contrastarlos con la app real cuando exista (tarea T14).
+Los diagramas de actividad, estados y secuencia describen la configuración **prevista** (`documentacion/bloque-2/configuracion-appsheet.md`). Hay que contrastarlos con la app cuando exista (tarea T14).
 
