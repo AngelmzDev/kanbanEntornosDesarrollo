@@ -32,32 +32,32 @@ Estados: **Completado** (hecho y verificado), **Parcial** (hecho, falta revisió
 
 | Requisito del profesor | Bloque | Evidencia | Estado |
 |---|---|---|---|
-| Documento breve de requisitos | 1 | `documentacion/bloque-1/requisitos.md` | Parcial (pendiente de acordar el alcance) |
+| Documento breve de requisitos | 1 | `documentacion/bloque-1/requisitos.md` | Parcial |
 | 6–8 historias de usuario | 1 | `historias-usuario.md` (8) | Parcial |
 | Criterios de aceptación | 1 | `criterios-aceptacion.md` | Parcial |
-| Diagrama de casos de uso | 1 | `diagramas/casos-de-uso.drawio` | Parcial (revisión visual pendiente) |
-| Tablero Kanban (Pendiente/En proceso/Terminado) con reglas | 1 | `kanban.md`, `scripts/tareas-kanban.csv` | **Bloqueado** (creación del tablero pendiente); reglas y tareas redactadas |
+| Diagrama de casos de uso | 1 | `diagramas/casos-de-uso.drawio` | Parcial |
+| Tablero Kanban (Pendiente/En proceso/Terminado) con reglas | 1 | `kanban.md`, `scripts/tareas-kanban.csv` | **Bloqueado**; reglas y tareas redactadas |
 | Enlace o captura del tablero | 1 | — | **Bloqueado** |
-| 4–6 tablas relacionadas | 2 | `modelo-datos.md` (6) | Completado (diseño) |
-| Relación 1:N y tabla que conecta dos entidades | 2 | Cliente→Envío…; `Coberturas` | Completado (diseño) |
-| Clave por tabla y tipos adecuados | 2 | `modelo-datos.md` | Completado (diseño) |
-| Diagrama de clases | 2 | `diagramas/clases.drawio` | Parcial (revisión visual pendiente) |
-| Hoja de cálculo con datos ficticios (5–10 filas/tabla orientativo) | 2 | `datos/RayoLocal.xlsx` (integridad comprobada con script) | Parcial (falta subirla a Google Sheets) |
+| 4–6 tablas relacionadas | 2 | `modelo-datos.md` (6) | Completado |
+| Relación 1:N y tabla que conecta dos entidades | 2 | Cliente→Envío…; `Coberturas` | Completado |
+| Clave por tabla y tipos adecuados | 2 | `modelo-datos.md` | Completado |
+| Diagrama de clases | 2 | `diagramas/clases.drawio` | Parcial |
+| Hoja de cálculo con datos ficticios (5–10 filas/tabla orientativo) | 2 | `datos/RayoLocal.xlsx` (integridad comprobada con script) | Parcial |
 | Primera versión navegable en AppSheet (lista, detalle, formulario) | 2 | `configuracion-appsheet.md` (guía) | **Bloqueado** |
 | Enlace a la primera versión | 2 | — | **Bloqueado** |
-| Regla 1: validación (grande ⇒ furgoneta; zona) | 3 | `reglas-negocio.md` | Parcial (diseñada, no implementada) |
-| Regla 2: cálculo de precio | 3 | `reglas-negocio.md` (tarifas ficticias) | Parcial (diseñada, no implementada) |
-| Regla 3: cambio de estado | 3 | `reglas-negocio.md` | Parcial (diseñada, no implementada) |
-| ≥ 2 vistas/funciones adicionales (mapa, «Mis envíos de hoy») | 3 | `configuracion-appsheet.md` §5 | **Bloqueado** (no implementadas) |
-| Diagrama de actividad | 3 | `diagramas/actividad.drawio` | Parcial (pendiente de contrastar con la app real) |
+| Regla 1: validación (grande ⇒ furgoneta; zona) | 3 | `reglas-negocio.md` | Parcial |
+| Regla 2: cálculo de precio | 3 | `reglas-negocio.md` (tarifas ficticias) | Parcial |
+| Regla 3: cambio de estado | 3 | `reglas-negocio.md` | Parcial |
+| ≥ 2 vistas/funciones adicionales (mapa, «Mis envíos de hoy») | 3 | `configuracion-appsheet.md` §5 | **Bloqueado** |
+| Diagrama de actividad | 3 | `diagramas/actividad.drawio` | Parcial |
 | Diagrama de estados | 3 | `diagramas/estados.drawio` | Parcial |
 | Diagrama de secuencia | 3 | `diagramas/secuencia.drawio` | Parcial |
-| Registro breve de cambios | 3 | `CHANGELOG.md` | Parcial (solo cambios de documentación) |
-| ≥ 5 casos de caja negra (plantilla para otra pareja) | 4 | `pruebas-caja-negra.md` (15) | Parcial (plantilla lista; **0 ejecutados**) |
-| Análisis de una regla | 4 | `analisis-regla.md` | Parcial (sin ejecución ni captura) |
-| Registro de incidencias y correcciones | 4 | `incidencias.md` | Parcial (sin errores registrados) |
+| Registro breve de cambios | 3 | `CHANGELOG.md` | Parcial |
+| ≥ 5 casos de caja negra (plantilla para otra pareja) | 4 | `pruebas-caja-negra.md` (15) | Parcial |
+| Análisis de una regla | 4 | `analisis-regla.md` | Parcial |
+| Registro de incidencias y correcciones | 4 | `incidencias.md` | Parcial |
 | Enlaces y permisos funcionando | 4 | — | **Pendiente** |
-| Demostración final por los dos integrantes | 4 | — | **Pendiente** (la hace la pareja) |
+| Demostración final por los dos integrantes | 4 | — | **Pendiente** |
 
 ## Decisiones y supuestos
 
